@@ -1,7 +1,7 @@
 ---
 title: "¿Cuál es la utilidad de aprender HTML?"
 lens: "builder_lens"
-image: "https://res.cloudinary.com/flaex/image/upload/v1785346408/fpolania-app/blog/flaex_para_que_sirve_html.webp"
+image: "https://res.cloudinary.com/flaex/image/upload/v1796742493/flaex_para_que_sirve_html.webp"
 language: "es"
 pillar: "Technical Alchemy (The Builder Lens)"
 originalLanguage: "Spanish"
@@ -46,7 +46,7 @@ Algunos de los elementos más comunes del lenguaje nos permiten organizar:
 
 Utiliza este editor en vivo para experimentar con el código HTML en tiempo real. Puedes modificar el texto o añadir nuevas etiquetas en el panel izquierdo para ver el resultado renderizado de inmediato en la salida del navegador. Si deseas una experiencia sin distracciones, haz clic en **Pop-up Editor** para abrir la ventana modal a pantalla completa.
 
-<html-playground data-filename="index.html" data-code="&lt;h1&gt;Estructura de Información&lt;/h1&gt;&#10;&lt;p&gt;HTML organiza el contenido de la web.&lt;/p&gt;&#10;&lt;ul&gt;&#10;  &lt;li&gt;Elemento 1&lt;/li&gt;&#10;  &lt;li&gt;Elemento 2&lt;/li&gt;&#10;&lt;/ul&gt;&#10;&lt;img src=&quot;https://res.cloudinary.com/flaex/image/upload/v1785346408/fpolania-app/blog/flaex_para_que_sirve_html.webp&quot; alt=&quot;Ejemplo HTML&quot; /&gt;"></html-playground>
+<html-playground data-filename="index.html" data-code="&lt;h1&gt;Estructura de Información&lt;/h1&gt;&#10;&lt;p&gt;HTML organiza el contenido de la web.&lt;/p&gt;&#10;&lt;ul&gt;&#10;  &lt;li&gt;Elemento 1&lt;/li&gt;&#10;  &lt;li&gt;Elemento 2&lt;/li&gt;&#10;&lt;/ul&gt;&#10;&lt;img src=&quot;https://res.cloudinary.com/flaex/image/upload/v1796742493/flaex_para_que_sirve_html.webp&quot; alt=&quot;Ejemplo HTML&quot; /&gt;"></html-playground>
 
 Curiosamente, dentro de la comunidad de programadores se debate si realmente es un lenguaje de programación porque no es útil para realizar las tareas más básicas que normalmente proveen otros lenguajes. Sin importar cuál sea el resultado de este debate, conocer y emplear HTML se ha convertido en un conocimiento importante porque permite darle a nuestras actividades laborales un valor agregado por la importancia que tiene internet en la vida diaria.
 
