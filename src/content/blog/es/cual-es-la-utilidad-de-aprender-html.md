@@ -19,7 +19,7 @@ Gran parte de lo que se encuentra en la red referente a HTML, está enfocado en 
 
 Sin embargo, afirmar que _aprender HTML es útil únicamente_ para ingenieros en computación, sistemas, telecomunicaciones, electrónica y carreras afines, está alejado de la realidad. Existen otras profesiones que podrían sacarle provecho para complementar, agilizar las actividades diarias o generar fuentes de ingresos adicionales:
 
-| Icono | Profesión / Rol | Ventaja / Aplicación |
+|  | Profesión / Rol | Ventaja / Aplicación |
 | :---: | :--- | :--- |
 | <span class="material-symbols-outlined text-primary">record_voice_over</span> | **Comunicadores sociales** | Para organizar y jerarquizar información de manera nativa en la web. |
 | <span class="material-symbols-outlined text-primary">design_services</span> | **Diseñadores gráficos y comunicadores visuales** | Para entender la viabilidad web y hablar el mismo lenguaje que los equipos técnicos. |

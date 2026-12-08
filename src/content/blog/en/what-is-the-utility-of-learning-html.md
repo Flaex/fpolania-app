@@ -17,7 +17,7 @@ Web programming is one of the most in-demand professions, and HTML is its undisp
 
 Professionals from various fields can gain a competitive advantage by mastering this language:
 
-| Icon | Role | Advantage / Application |
+|  | Role | Advantage / Application |
 | :---: | :--- | :--- |
 | <span class="material-symbols-outlined text-primary">record_voice_over</span> | **Communicators & Content Strategists** | To organize and hierarchize information natively on the web. |
 | <span class="material-symbols-outlined text-primary">design_services</span> | **Graphic Designers & Visual Communicators** | To understand digital feasibility and speak the same language as technical teams. |
